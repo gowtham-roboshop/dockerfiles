@@ -1,5 +1,5 @@
 FROM almalinux:9
 RUN dnf install nginx -y
-RUN rm -f /usr/share/nginx/html/*
+RUN rm -rf /usr/share/nginx/html/*
 COPY index.html /usr/nginx/html/index.html
 CMD ["nginx", "-g", "daemon off;"]
